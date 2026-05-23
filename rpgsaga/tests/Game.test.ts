@@ -44,7 +44,6 @@ describe('RPG Saga Tests', () => {
     const archer = HeroFactory.createSpecificHero('Лучник', 'Леголас', 100, 20);
     const target = HeroFactory.createSpecificHero('Рыцарь', 'Враг', 100, 20);
     
-    // Делаем несколько попыток
     let fireArrowsUsed = false;
     for (let i = 0; i < 20; i++) {
       Logger.clear();
